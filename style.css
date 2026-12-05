@@ -1,0 +1,34 @@
+body {
+    background-color: black;
+}
+
+#Egendesign {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    margin: 5rem;
+    padding-bottom: 5rem;
+    
+}
+#color {
+    margin-right: 20rem;
+     margin-left:1rem;
+}
+#content {
+    margin-right: 20rem;
+     margin-left:1rem;
+}
+#divstyle {
+    margin-right: 29.5rem;
+     margin-left:1rem;
+}
+#button {
+    margin-right: 31rem;
+    margin-left:2rem;
+    margin-top: 1rem;
+
+}
+label {
+    margin-left: 1rem;
+    padding: 0.5rem;
+}
