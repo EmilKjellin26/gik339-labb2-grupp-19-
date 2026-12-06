@@ -32,3 +32,9 @@ label {
     margin-left: 1rem;
     padding: 0.5rem;
 }
+#box {
+    height : 10rem;
+    border: 2rem solid black;
+    margin: 2rem;
+
+}
